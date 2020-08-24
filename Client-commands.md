@@ -14,3 +14,24 @@
 
 We need a list of the aliases somewhere, preferably from the metadata catalogue.
 Metadata could be either fetched from the file or given as arguments.
+
+# alternative syntaxes
+
+nr. 1 redis inspired
+```
+mms list-production-hubs 
+mms list-events mms subscribe-events mms post-event --from-file=<blurgH> 
+mms post-event --data='{"name": "Arome Arctic"}' 
+```
+
+nr. 2 kubectl inspired
+```
+mms list events
+mms list production-hubs 
+```
+
+nr. 3
+```
+mms events list
+mms production-hub subscribe 
+```
