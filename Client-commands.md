@@ -20,7 +20,8 @@ Metadata could be either fetched from the file or given as arguments.
 nr. 1 redis inspired
 ```
 mms list-production-hubs
-mms list-events mms subscribe-events
+mms list-events
+ mms subscribe-events
 mms post-event --from-file=<blurgH>
 mms post-event --data='{"name": "Arome Arctic"}'
 ```
