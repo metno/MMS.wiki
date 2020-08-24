@@ -30,7 +30,7 @@ mms list events
 mms list production-hubs 
 ```
 
-nr. 3 azure inspired
+nr. 3 azure and openstack inspired
 ```
 mms events list
 mms production-hub subscribe 
