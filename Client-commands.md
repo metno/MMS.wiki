@@ -19,20 +19,20 @@ Metadata could be either fetched from the file or given as arguments.
 
 nr. 1 redis inspired
 ```
-mms list-production-hubs 
+mms list-production-hubs
 mms list-events mms subscribe-events
- mms post-event --from-file=<blurgH> 
-mms post-event --data='{"name": "Arome Arctic"}' 
+mms post-event --from-file=<blurgH>
+mms post-event --data='{"name": "Arome Arctic"}'
 ```
 
 nr. 2 kubectl inspired
 ```
 mms list events
-mms list production-hubs 
+mms list production-hubs
 ```
 
 nr. 3 azure and openstack inspired
 ```
 mms events list
-mms production-hub subscribe 
+mms production-hub subscribe
 ```
