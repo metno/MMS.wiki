@@ -1,9 +1,11 @@
 # Decisions taken
 
 ## Architecture
-We are going for a distributed set of production hubs (senders). ![](https://github.com/metno/MMS/blob/master/integratedP2P.png?raw=true) This implies that all production hubs need to run their own webservice providing /status,/healthz and /info or /metadata together with an endpoint for the message source. The reasoning is that this will lead to a more robust and simpler system and it is easier to convert to a centralized one later if needed than it would be to convert a centralized one to a distributed one.
+We are going for a distributed set of production hubs (senders).
+![Integrated peer to peer](https://github.com/metno/MMS/blob/master/integratedP2P.png?raw=true)
+This implies that all production hubs need to run their own webservice providing /status,/healthz and /info or /metadata together with an endpoint for the message source. The reasoning is that this will lead to a more robust and simpler system and it is easier to convert to a centralized one later if needed than it would be to convert a centralized one to a distributed one.
 
-![](https://github.com/metno/MMS/blob/master/sentralServer.png?raw=true)
+![Sentral messaging server](https://github.com/metno/MMS/blob/master/sentralServer.png?raw=true)
 
 Sketch of centralized architecture
 
