@@ -1,9 +1,11 @@
 # Decisions taken
 
 ## Architecture
-We are going for a distributed set of production hubs (senders). This implies that all production hubs need to run their own webservice providing ![](https://github.com/metno/MMS/blob/master/integratedP2P.png?raw=true)
+We are going for a distributed set of production hubs (senders). ![](https://github.com/metno/MMS/blob/master/integratedP2P.png?raw=true) This implies that all production hubs need to run their own webservice providing /status,/healthz and /info or /metadata together with an endpoint for the message source. The reasoning is that this will lead to a more robust and simpler system and it is easier to convert to a centralized one later if needed than it would be to convert a centralized one to a distributed one.
+
 ![](https://github.com/metno/MMS/blob/master/sentralServer.png?raw=true)
-/status,/healthz and /info or /metadata together with an endpoint for the message source. The reasoning is that this will lead to a more robust and simpler system and it is easier to convert to a centralized one later if needed than it would be to convert a centralized one to a distributed one.
+
+Sketch of centralized architecture
 
 ## Command line framework
 We pick urfave/cli as a framework due to simpler design. If needed we can switch to spf13/cobra when we see the need, there are some good arguments for using it:
