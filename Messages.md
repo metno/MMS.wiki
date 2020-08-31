@@ -1,0 +1,1 @@
+Description of messages sent by MMS
