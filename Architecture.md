@@ -1,1 +1,0 @@
-![Central](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/metno/MMS/master/architecture/sentralServer.plantuml) 
