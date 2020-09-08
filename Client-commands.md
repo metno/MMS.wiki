@@ -4,11 +4,18 @@
 
 `mms config show`
 
-```
-
-```
-
 ## Send a message
+
+### Implicitly defined
+* production hub
+* timestamp
+
+### Needs to be defined (choices)
+* path
+* parent dataset
+* short name (alternative_name, slug)
+
+`mms post --ncfile meps_det_2_5km_20200821T06Z.ncml`
 
 `mms post --type created --source ecflow-nwp --product <UUID> or <alias> --file <path>/meps_det_2_5km_20200821T06Z.ncml`
 (post product is maybe redundant?, maybe only post)
