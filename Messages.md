@@ -1,4 +1,4 @@
-Description of messages sent by MMS
+Description of messages sent by MMS, as an improvement to productstatus should be human readable
 
 ## Header (Metadata)
 
